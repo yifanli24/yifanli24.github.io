@@ -15,6 +15,10 @@ nav_order: 2
     font-style: normal;
     font-weight: 700;
   }
+
+  .publications .links a[role="button"][href^="https://doi.org/"] {
+    display: none;
+  }
 </style>
 
 <p style="padding: 0.75rem 1rem; border-left: 3px solid var(--global-theme-color, #b509ac); background-color: rgba(181, 9, 172, 0.08); border-radius: 0.25rem;">
@@ -32,8 +36,26 @@ nav_order: 2
 </div>
 
 <script>
-  // The site-wide max_author_limit is 5; show only the authors up to Yifan Li for this entry.
   document.addEventListener("DOMContentLoaded", function () {
+    // The bibliography template can leave a line break before the date comma.
+    document.querySelectorAll(".publications .author + .periodical").forEach(function (periodical) {
+      var citationEnd = periodical.lastChild;
+      if (citationEnd && citationEnd.nodeType === Node.TEXT_NODE) {
+        citationEnd.textContent = citationEnd.textContent.replace(/\s*,\s*/g, ", ").trimEnd();
+      }
+    });
+
+    // Add the abstract label after the date rendered from the bibliography.
+    var lancet = document.querySelector("#marais2023healthburden");
+    var citation = lancet && lancet.querySelector(".periodical");
+    var kind = lancet && lancet.querySelector(".publication-kind");
+    if (citation && kind) {
+      var lineBreak = kind.nextElementSibling;
+      if (lineBreak && lineBreak.tagName === "BR") lineBreak.remove();
+      citation.append(" · ", kind);
+    }
+
+    // The site-wide max_author_limit is 5; show only the authors up to Yifan Li for this entry.
     var author = document.querySelector("#marais2023emissioncontrols .author");
     if (!author) return;
     var shown = ["Eloise A. Marais", "Jamie M. Kelly", "Karn Vohra"];

@@ -28,11 +28,8 @@ _[107th AMS Annual Meeting](https://annual.ametsoc.org/2027/)_ · [Session 11B](
 
 _[Intermountain West Ozone Exchange](https://ozoneexchange.org/)_ · [Session 8](https://ozoneexchange.org/conference-details/program/session-8-unique-geographic-challenges-for-intermountain-west/) · Loveland, CO, USA · Oct. 27, 2026
 
-**Oral Presentation (Speaker)** · \[[Slides](https://ozoneexchange.org/wp-content/uploads/2026/10/S8.5-IMW_Ozone_Exchange_Session8_Yifan_Li_PU-1.pdf){: .font-semibold}\] \[[Recording](https://www.youtube.com/watch?v=prJ6gm7qb28&t=4s){: .font-semibold}\]
-
-<p style="padding: 0.75rem 1rem; border-left: 3px solid var(--global-theme-color, #b509ac); background-color: rgba(181, 9, 172, 0.08); border-radius: 0.25rem;">
-  Awarded a <strong style="font-weight: 700;">$2,200 student grant</strong> from the Colorado Air Quality Enterprise
-</p>
+**Oral Presentation (Speaker)** · \[[Slides](https://ozoneexchange.org/wp-content/uploads/2026/10/S8.5-IMW_Ozone_Exchange_Session8_Yifan_Li_PU-1.pdf){: .font-semibold}\] \[[Recording](https://www.youtube.com/watch?v=prJ6gm7qb28&t=4s){: .font-semibold}\] · <mark style="background-color: color-mix(in srgb, var(--global-theme-color) 14%, transparent); color: inherit; border-radius: 0.2em; padding: 0.05em 0.25em; -webkit-box-decoration-break: clone; box-decoration-break: clone;">Awarded a <strong style="white-space: nowrap;">$2,200 student grant</strong> from the Colorado Air Quality Enterprise</mark>
+{: style="font-size: 0.97em;"}
 
 <div aria-hidden="true" style="height: 1rem;"></div>
 
@@ -56,7 +53,7 @@ _[EGU General Assembly 2026](https://www.egu26.eu/?utm_source=chatgpt.com)_ · [
 
 _[UK Public Health Science 2023](<https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(23)00508-1/fulltext>)_ · London, UK · Nov. 24, 2023
 
-**Poster Presentation (Co-author)** · \[[**Abstract:**{: .font-semibold style="color: inherit;"} _The Lancet_{: style="color: inherit;"}, 402(Suppl. 1), S66 (2023)](<https://doi.org/10.1016/S0140-6736(23)02099-8?utm_source=chatgpt.com>)\] \[[Poster](https://maraisresearchgroup.co.uk/Presentations/Vohra-TheLancet-2023.pdf){: .font-semibold}\]
+**Poster Presentation (Co-author)** · \[[**Abstract:**{: .font-semibold style="color: inherit;"} _The Lancet_{: style="color: inherit;"}, 402 (Suppl. 1), S66 (2023)](<https://doi.org/10.1016/S0140-6736(23)02099-8?utm_source=chatgpt.com>)\] \[[Poster](https://maraisresearchgroup.co.uk/Presentations/Vohra-TheLancet-2023.pdf){: .font-semibold}\]
 
 </article>
 
