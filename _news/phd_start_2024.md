@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I started my Ph.D. in the [Atmospheric and Oceanic Sciences (AOS) Program](https://aos.princeton.edu/) at Princeton University, advised by [Prof. Larry Horowitz](https://www.gfdl.noaa.gov/larry-horowitz-research/).
+Started my PhD in the [Atmospheric and Oceanic Sciences (AOS) Program](https://aos.princeton.edu/) at Princeton University, advised by [Prof. Larry Horowitz](https://www.gfdl.noaa.gov/larry-horowitz-research/).

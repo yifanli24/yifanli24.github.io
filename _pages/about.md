@@ -21,8 +21,7 @@ social: true # includes social icons at the bottom of the page
 
 announcements:
   enabled: false # News is rendered below the biography with a custom heading
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  limit: 5 # Number of news items to show on the homepage
 
 
 # latest_posts:
@@ -31,15 +30,57 @@ announcements:
 #   limit: 3 # leave blank to include all the blog posts
 ---
 
+<style>
+  #biography {
+    clear: both;
+  }
+
+  @media (min-width: 576px) {
+    #biography {
+      clear: none;
+      display: flow-root;
+    }
+  }
+</style>
+
+<div id="biography" markdown="1">
+
 I am a third-year Ph.D. student in the Atmospheric and Oceanic Sciences (AOS) Program at Princeton University. I have been advised by the late [Prof. Larry Horowitz](https://www.gfdl.noaa.gov/larry-horowitz-research/) (Princeton AOS / NOAA GFDL), [Dr. Meiyun Lin](https://www.gfdl.noaa.gov/meiyun-lin-homepage/) (NOAA GFDL), [Dr. Vaishali Naik](https://www.gfdl.noaa.gov/vaishali-naik-s-homepage/) (NOAA GFDL), and [Prof. Stephan Fueglistaler](https://geosciences.princeton.edu/people/stephan-fueglistaler) (Princeton AOS). My research interests include atmospheric chemistry and air pollution.
 
-I received dual Bachelor of Science degrees in Atmospheric Sciences from the [University of Reading](https://www.reading.ac.uk/meteorology/) (UoR, UK) and [Nanjing University of Information Science and Technology](https://www.reading.ac.uk/about/nuist.aspx) (NUIST, China), graduating with [First-Class Honours](https://studyabroad.reading.ac.uk/incoming/grade-system/). During my undergraduate studies, I was advised by [Prof. Jian Cao](https://www.researchgate.net/profile/Jian-Cao-23) (NUIST) and [Dr. Xiaomeng Shen](https://www.researchgate.net/profile/Xiaocen-Shen) (UoR). I was also a visiting student in the [Atmospheric Composition and Air Quality Group](https://maraisresearchgroup.co.uk/people.html) at University College London (UCL) during the summer of 2022, under the supervision of [Prof. Eloise Marais](https://profiles.ucl.ac.uk/77783-eloise-marais).
+I received dual Bachelor of Science degrees in Atmospheric Sciences from the [University of Reading](https://www.reading.ac.uk/meteorology/) (UoR, UK) and [Nanjing University of Information Science and Technology](https://www.reading.ac.uk/about/nuist.aspx) (NUIST, China), graduating with [First-Class Honours](https://studyabroad.reading.ac.uk/incoming/grade-system/). During my undergraduate studies, I was advised by [Prof. Jian Cao](https://www.researchgate.net/profile/Jian-Cao-23) (NUIST) and [Dr. Xiaomeng Shen](https://www.researchgate.net/profile/Xiaocen-Shen) (UoR). I was also a visiting student in the [Atmospheric Composition and Air Quality Group](https://maraisresearchgroup.co.uk/people.html?utm_source=chatgpt.com) at University College London (UCL) during the summer of 2022, under the supervision of [Prof. Eloise Marais](https://profiles.ucl.ac.uk/77783-eloise-marais?utm_source=chatgpt.com).
 
 Outside of research, I enjoy playing basketball, tennis, and [chess](https://www.chess.com/member/evan000024).
 
-<h2 style="clear: both;"><a href="{{ '/news/' | relative_url }}" style="color: inherit;"><strong>News</strong></a></h2>
+</div>
 
-{% include news.liquid limit=true %}
+<h2 id="news-heading" style="clear: both;"><a href="{{ '/news/' | relative_url }}" style="color: inherit;"><strong>News</strong></a></h2>
+
+{% assign latest_news = site.news | sort: 'date' | reverse %}
+{% if latest_news.size > 0 %}
+
+<div class="table-responsive">
+  <table class="table table-sm table-borderless" aria-labelledby="news-heading" style="color: var(--global-text-color);">
+    <tbody>
+      {% for item in latest_news limit: page.announcements.limit %}
+        <tr>
+          <th scope="row" style="width: 1%; white-space: nowrap; padding-right: 1rem;">
+            <time datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: '%b %-d, %Y' }}</time>
+          </th>
+          <td>
+            {% if item.inline %}
+              {{ item.content | remove: '<p>' | remove: '</p>' | emojify }}
+            {% else %}
+              <a class="news-title" href="{{ item.url | relative_url }}">{{ item.title }}</a>
+            {% endif %}
+          </td>
+        </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% else %}
+No news so far.
+{% endif %}
 
 <h2 style="clear: both;"><strong>Selected Awards &amp; Recognition</strong></h2>
 

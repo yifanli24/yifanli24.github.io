@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I presented a poster at the [GFDL–Princeton 71st Anniversary Symposium](https://www.gfdl.noaa.gov/gfdl-princeton-71st-anniversary-symposium/) in Princeton, NJ, USA. My [poster (PDF)]({{ '/assets/pdf/yifan-li-gfdl-princeton-2026-poster.pdf' | relative_url }}) is available here. I also had the honor of taking a [photo]({{ '/syukuro-manabe-photo/' | relative_url }}) with [the 2021 Nobel Laureate in Physics, Syukuro Manabe](https://www.nobelprize.org/prizes/physics/2021/manabe/facts/).
+Presented a poster at the [GFDL–Princeton 71st Anniversary Symposium](https://www.gfdl.noaa.gov/gfdl-princeton-71st-anniversary-symposium/) in Princeton, NJ, USA. \[[Poster]({{ '/assets/pdf/yifan-li-gfdl-princeton-2026-poster.pdf' | relative_url }})\] \[[Photo with Syukuro Manabe, a 2021 Nobel Laureate in Physics]({{ '/syukuro-manabe-photo/' | relative_url }}?utm_source=chatgpt.com)\]
