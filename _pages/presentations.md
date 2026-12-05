@@ -30,6 +30,10 @@ nav_order: 2.5
 <p>
   Slides:
   <a href="https://ozoneexchange.org/wp-content/uploads/2026/10/S8.5-IMW_Ozone_Exchange_Session8_Yifan_Li_PU-1.pdf" style="text-decoration: none;"><em style="color: inherit;">PDF</em></a>
+  <span style="display: inline-block; margin-left: 1.25rem; white-space: nowrap;">
+    Recording:
+    <a href="https://www.youtube.com/watch?v=prJ6gm7qb28&amp;t=4s" style="text-decoration: none;"><em style="color: inherit;">YouTube</em></a>
+  </span>
 </p>
 
 <p style="padding: 0.75rem 1rem; border-left: 3px solid var(--global-theme-color, #b509ac); background-color: rgba(181, 9, 172, 0.08); border-radius: 0.25rem;">
